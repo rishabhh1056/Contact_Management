@@ -1,0 +1,5 @@
+// Fix for contacts_service namespace issue
+afterEvaluate {
+    project.android.namespace = "github.invisiblecamera.contacts_service"
+}
+
